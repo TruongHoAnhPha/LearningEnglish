@@ -8,4 +8,9 @@
     <!-- Folder where production build objects will be placed -->
     <BuildOutputFolder>$(MSBuildProjectDirectory)\dist</BuildOutputFolder>
   </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="public\audio\" />
+    <Folder Include="public\images\" />
+    <Folder Include="public\models\" />
+  </ItemGroup>
 </Project>
