@@ -1,3 +1,7 @@
 <Solution>
   <Project Path="MCAI.API/MCAI.API.csproj" />
+  <Project Path="MCAI.WEB/mcai.web.esproj">
+    <Build />
+    <Deploy />
+  </Project>
 </Solution>
